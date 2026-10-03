@@ -1,62 +1,157 @@
 [
-{
-  "title": {
-    "ES": "Dalí Fellowship Programme",
-    "EN": "Dalí Fellowship Programme",
-    "CA": "Dalí Fellowship Programme"
+  {
+    "title": {
+      "ES": "CHECKPOINT: jugar y pensar para construir el futuro",
+      "EN": "CHECKPOINT: playing and thinking to build the future",
+      "CA": "CHECKPOINT: jugar i pensar per construir el futur"
+    },
+    "category": {
+      "ES": "Exposición",
+      "EN": "Exhibition",
+      "CA": "Exposició"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Exposición colectiva en La Casa Encendida",
+      "EN": "Collective exhibition at La Casa Encendida",
+      "CA": "Exposició col·lectiva a La Casa Encendida"
+    },
+    "link": "https://www.lacasaencendida.es/intervencion/checkpoint-jugar-y-pensar-para-construir-el-futuro"
   },
-  "category": {
-      "ES": "Investigación Artística",
-      "EN": "Art Research",
-      "CA": "Recerca Artística"
+  {
+    "title": {
+      "ES": "Pool de expertos de EIT Culture & Creativity",
+      "EN": "EIT Culture & Creativity Pool of Experts",
+      "CA": "Pool d’experts d’EIT Culture & Creativity"
+    },
+    "category": {
+      "ES": "Jurado",
+      "EN": "Jury",
+      "CA": "Jurat"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Participación en el pool de expertos para evaluadores y relatores",
+      "EN": "Participation in the pool of experts for evaluators and rapporteurs",
+      "CA": "Participació en el pool d’experts per a avaluadors i relators"
+    },
+    "link": "https://eit-culture-creativity.eu"
   },
-  "year": "2026",
-  "description": {
-    "ES": "Beca de investigación - Fundación Gala-Salvador Dalí.",
-    "EN": "Research fellowship - Gala-Salvador Dalí Foundation.",
-    "CA": "Beca de recerca - Fundació Gala-Salvador Dalí."
+  {
+    "title": {
+      "ES": "Patrones oscuros — Bluetile",
+      "EN": "Dark Patterns — Bluetile",
+      "CA": "Patrons foscos — Bluetile"
+    },
+    "category": {
+      "ES": "Consultoría",
+      "EN": "Consultancy",
+      "CA": "Consultoria"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Consultoría sobre patrones oscuros en videojuegos para Bluetile",
+      "EN": "Consultancy on dark patterns in video games for Bluetile",
+      "CA": "Consultoria sobre patrons foscos en videojocs per a Bluetile"
+    },
+    "link": "https://www.bluetile.com"
   },
-  "link": "https://www.salvador-dali.org/es/fundacion-dali/becas/dali-fellowship-programme/"
-},
-	{
-  "title": {
-    "ES": "Visitante ESBRINA",
-    "EN": "ESBRINA Visitor",
-    "CA": "Visitant ESBRINA"
-  },
-  "category": {
+  {
+    "title": {
+      "ES": "Profesor lector — UOC",
+      "EN": "Assistant Professor — UOC",
+      "CA": "Professor lector — UOC"
+    },
+    "category": {
       "ES": "Academia",
       "EN": "Academia",
       "CA": "Acadèmia"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Docencia e investigación en la Universitat Oberta de Catalunya",
+      "EN": "Teaching and research at the Universitat Oberta de Catalunya",
+      "CA": "Docència i recerca a la Universitat Oberta de Catalunya"
+    },
+    "link": "https://recerca.uoc.edu/investigadores/2580846/detalle"
   },
-  "year": "2026",
-  "description": {
-    "ES": "Estancia de investigación en educación y TIC.",
-    "EN": "Research stay in education and ICT.",
-    "CA": "Estada de recerca en educació i TIC."
+  {
+    "title": {
+      "ES": "Videojuegos, datos y disputa cultural en la era de las plataformas",
+      "EN": "Video games, data and cultural contestation in the platform era",
+      "CA": "Videojocs, dades i disputa cultural en l’era de les plataformes"
+    },
+    "category": {
+      "ES": "Programa Público",
+      "EN": "Public Program",
+      "CA": "Programa Públic"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Diálogo en la Biennal de Pensament de Barcelona",
+      "EN": "Discussion at Barcelona’s Biennal de Pensament",
+      "CA": "Diàleg a la Biennal de Pensament de Barcelona"
+    },
+    "link": "https://www.biennaldepensament.barcelona/es/actividades/videojuegos-datos-y-disputa-cultural-en-la-era-de-las-plataformas"
   },
-  "link": "https://esbrina.eu/es/visitantes/"
-}, 
-{
-	  "title": {
-		"ES": "Infancias, videojuegos y patrones oscuros de diseño",
-		"EN": "Childhood, Video Games, and Dark Design Patterns",
-		"CA": "Infàncies, videojocs i patrons foscos de disseny"
-	  },
-	  "category": {
-		"ES": "Consultoría",
-		"EN": "Consultancy",
-		"CA": "Consultoria"
-	  },
-	  "year": "2026",
-	  "description": {
-		"ES": "Artículo de opinión sobre retos para la comunidad educativa.",
-		"EN": "Opinion article on challenges for the educational community.",
-		"CA": "Article d'opinió sobre reptes per a la comunitat educativa."
-	  },
-	  "link": "https://eldiariodelaeducacion.com/2026/03/16/videojuegos-online-menores-riesgos-educacion/"
-	},
-    {
+  {
+    "title": {
+      "ES": "Dalí Fellowship Programme",
+      "EN": "Dalí Fellowship Programme",
+      "CA": "Dalí Fellowship Programme"
+    },
+    "category": {
+      "ES": "Investigación Artística",
+      "EN": "Art Research",
+      "CA": "Recerca Artística"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Beca de investigación - Fundación Gala-Salvador Dalí.",
+      "EN": "Research fellowship - Gala-Salvador Dalí Foundation.",
+      "CA": "Beca de recerca - Fundació Gala-Salvador Dalí."
+    },
+    "link": "https://www.salvador-dali.org/es/fundacion-dali/becas/dali-fellowship-programme/"
+  },
+  {
+    "title": {
+      "ES": "Visitante ESBRINA",
+      "EN": "ESBRINA Visitor",
+      "CA": "Visitant ESBRINA"
+    },
+    "category": {
+      "ES": "Academia",
+      "EN": "Academia",
+      "CA": "Acadèmia"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Estancia de investigación en educación y TIC.",
+      "EN": "Research stay in education and ICT.",
+      "CA": "Estada de recerca en educació i TIC."
+    },
+    "link": "https://esbrina.eu/es/visitantes/"
+  },
+  {
+    "title": {
+      "ES": "Infancias, videojuegos y patrones oscuros de diseño",
+      "EN": "Childhood, Video Games, and Dark Design Patterns",
+      "CA": "Infàncies, videojocs i patrons foscos de disseny"
+    },
+    "category": {
+      "ES": "Consultoría",
+      "EN": "Consultancy",
+      "CA": "Consultoria"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Artículo de opinión sobre retos para la comunidad educativa.",
+      "EN": "Opinion article on challenges for the educational community.",
+      "CA": "Article d'opinió sobre reptes per a la comunitat educativa."
+    },
+    "link": "https://eldiariodelaeducacion.com/2026/03/16/videojuegos-online-menores-riesgos-educacion/"
+  },
+  {
     "title": {
       "ES": "RESPAWN",
       "EN": "RESPAWN",
@@ -94,25 +189,25 @@
     },
     "link": "https://www.hactebcn.org/es/actualitat/el-proyecto-al-calor-devenimos-hembras-seleccionado-para-la-beca-barcelona-crea-hacte/"
   },
-    {
-  "title": {
-    "ES": "Premio Ciudad de Barcelona",
-    "EN": "Barcelona City Award",
-    "CA": "Premi Ciutat de Barcelona"
+  {
+    "title": {
+      "ES": "Premio Ciudad de Barcelona",
+      "EN": "Barcelona City Award",
+      "CA": "Premi Ciutat de Barcelona"
+    },
+    "category": {
+      "ES": "Jurado",
+      "EN": "Jury",
+      "CA": "Jurat"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Miembro del jurado en la categoría de Cultura Digital.",
+      "EN": "Jury member in the Digital Culture category.",
+      "CA": "Membre del jurat en la categoria de Cultura Digital."
+    },
+    "link": "https://premsaicub.bcn.cat/2026/01/30/els-premis-ciutat-de-barcelona-2025-distingeixen-lexcellencia-en-els-ambits-de-la-cultura-la-ciencia-i-leducacio-amb-reconeixements-agrupats-en-19-categories/"
   },
-  "category": {
-    "ES": "Jurado",
-    "EN": "Jury",
-    "CA": "Jurat"
-  },
-  "year": "2026",
-  "description": {
-    "ES": "Miembro del jurado en la categoría de Cultura Digital.",
-    "EN": "Jury member in the Digital Culture category.",
-    "CA": "Membre del jurat en la categoria de Cultura Digital."
-  },
-  "link": "https://premsaicub.bcn.cat/2026/01/30/els-premis-ciutat-de-barcelona-2025-distingeixen-lexcellencia-en-els-ambits-de-la-cultura-la-ciencia-i-leducacio-amb-reconeixements-agrupats-en-19-categories/"
-},
   {
     "title": {
       "ES": "Zona Hacker",
@@ -132,25 +227,6 @@
     },
     "link": "https://zonahacker.arsgames.net/"
   },
-  {
-  "title": {
-    "ES": "Del Indiepocalypse al Indieverse",
-    "EN": "From Indiepocalypse to Indieverse",
-    "CA": "De l'Indiepocalypse a l'Indieverse"
-  },
-  "category": {
-    "ES": "Academia",
-    "EN": "Academia",
-    "CA": "Acadèmia"
-  },
-  "year": "2025",
-  "description": {
-    "ES": "Conferencia magistral en el I3V 2025",
-    "EN": "Keynote at the I3V 2025",
-    "CA": "Conferència magistral al I3V 2025."
-  },
-  "link": "https://i3v.citm.upc.edu/?page_id=131&lang=es"
-},
   {
     "title": {
       "ES": "Nostalgia de Futuro: atravesando el colapso ",
@@ -172,22 +248,60 @@
   },
   {
     "title": {
-      "ES": "Homo Ludens: videojuegos para entender el presente",
-      "EN": "Homo Ludens: videogames to understand the present",
-      "CA": "Homo Ludens: videjocs per entendre el present"
+      "ES": "Docencia Máster",
+      "EN": "Master's Teaching",
+      "CA": "Docència Màster"
     },
     "category": {
-      "ES": "Exposición",
-      "EN": "Exhibition",
-      "CA": "Exposició"
+      "ES": "Academia",
+      "EN": "Academia",
+      "CA": "Acadèmia"
     },
-    "year": "2020–2024",
+    "year": "2023–2026",
     "description": {
-      "ES": "Exposición sobre el videojuego como objeto cultural y artístico.",
-      "EN": "Exhibition on video games as cultural and artistic objects.",
-      "CA": "Exposició sobre el videojoc com a objecte cultural i artístic."
+      "ES": "Pensamiento computacional y teoría de arte digital en BAU.",
+      "EN": "Computational thinking and digital art theory at BAU.",
+      "CA": "Pensament computacional i teoria d'art digital a BAU."
     },
-    "link": "https://caixaforum.org/es/barcelona/p/homo-ludens-barcelona"
+    "link": "https://www.baued.es/estudios/masters-y-posgrados/master-en-artes-digitales-y-programacion-creativa"
+  },
+  {
+    "title": {
+      "ES": "Mesa del Videojuego Catalán",
+      "EN": "Catalan Video Game Council",
+      "CA": "Taula del Videojoc Catalá"
+    },
+    "category": {
+      "ES": "Consultoría",
+      "EN": "Consultancy",
+      "CA": "Consultoria"
+    },
+    "year": "2024-2026",
+    "description": {
+      "ES": "Participación en la definición de actuaciones.",
+      "EN": "Participation in the definition of strategic actions.",
+      "CA": "Participació en la definició d'actuacions."
+    },
+    "link": "https://www.videojocscatalans.cat/taula-videojocs#passem-pantalla"
+  },
+  {
+    "title": {
+      "ES": "Del Indiepocalypse al Indieverse",
+      "EN": "From Indiepocalypse to Indieverse",
+      "CA": "De l'Indiepocalypse a l'Indieverse"
+    },
+    "category": {
+      "ES": "Academia",
+      "EN": "Academia",
+      "CA": "Acadèmia"
+    },
+    "year": "2025",
+    "description": {
+      "ES": "Conferencia magistral en el I3V 2025",
+      "EN": "Keynote at the I3V 2025",
+      "CA": "Conferència magistral al I3V 2025."
+    },
+    "link": "https://i3v.citm.upc.edu/?page_id=131&lang=es"
   },
   {
     "title": {
@@ -196,7 +310,7 @@
       "CA": "La Ciutat Visible / La Ciutat en Joc"
     },
     "category": {
-       "ES": "Exposición",
+      "ES": "Exposición",
       "EN": "Exhibition",
       "CA": "Exposició"
     },
@@ -207,7 +321,8 @@
       "CA": "Exposició sobre jocs i espai urbà."
     },
     "link": "https://www.centrocentro.org/exposicion/la-ciudad-visible-la-ciudad-en-juego"
-  }, {
+  },
+  {
     "title": {
       "ES": "Cartografiar el poder: de la imprenta al algoritmo",
       "EN": "Mapping power: from the printing press to the algorithm",
@@ -266,44 +381,6 @@
   },
   {
     "title": {
-      "ES": "Presente y Futuro del Videojuego Español",
-      "EN": "Present and Future of Spanish Video Games",
-      "CA": "Present i Futur del Videojoc Espanyol"
-    },
-    "category": {
-      "ES": "Exposición",
-      "EN": "Exhibition",
-      "CA": "Exposició"
-    },
-    "year": "2024",
-    "description": {
-      "ES": "Exposición y ciclo de actividades en el Instituto Cervantes de Tokio",
-      "EN": "Exhibition and series of activities at the Cervantes Institute in Tokyo",
-      "CA": "Exposició i cicle d'activitats a l'Institut Cervantes de Tòquio"
-    },
-    "link": "https://cultura.cervantes.es/tokio/es/presente-y-futuro-del-videojuego-espa%C3%B1ol/172261"
-  },
-  {
-    "title": {
-      "ES": "GameArtopia - Archivo virtual jugable de Game Art iberoamericano.",
-      "EN": "GameArtopia - Playable virtual archive of Ibero-American Game Art.",
-      "CA": "GameArtopia - Arxiu virtual jugable de Game Art iberoamericà."
-    },
-    "category": {
-      "ES": "Exposición",
-      "EN": "Exhibition",
-      "CA": "Exposició"
-    },
-    "year": "2023–2024",
-    "description": {
-      "ES": "",
-      "EN": "",
-      "CA": ""
-    },
-    "link": "https://gameartopia.omeka.net/"
-  },
-  {
-    "title": {
       "ES": "Dirección de Tesis",
       "EN": "Thesis Supervision",
       "CA": "Direcció de Tesi"
@@ -320,44 +397,6 @@
       "CA": "Supervisió de recerca de màster en arts digitals."
     },
     "link": "#"
-  },
-  {
-  "title": {
-    "ES": "Diálogos Industria Videojuego",
-    "EN": "Video Game Industry Dialogues",
-    "CA": "Diàlegs Indústria Videojoc"
-  },
-  "category": {
-    "ES": "Programa Público",
-    "EN": "Public Program",
-    "CA": "Programa Públic"
-  },
-  "year": "2024",
-  "description": {
-    "ES": "Ciclo de conversaciones España-Japón.",
-    "EN": "Spain-Japan conversation cycle.",
-    "CA": "Cicle de converses Espanya-Japó."
-  },
-  "link": "https://www.youtube.com/watch?v=pyZD4f6cJ2s"
-},
-  {
-    "title": {
-      "ES": "Docencia Máster",
-      "EN": "Master's Teaching",
-      "CA": "Docència Màster"
-    },
-    "category": {
-      "ES": "Academia",
-      "EN": "Academia",
-      "CA": "Acadèmia"
-    },
-    "year": "2023–2026",
-    "description": {
-      "ES": "Pensamiento computacional y teoría de arte digital en BAU.",
-      "EN": "Computational thinking and digital art theory at BAU.",
-      "CA": "Pensament computacional i teoria d'art digital a BAU."
-    },
-    "link": "https://www.baued.es/estudios/masters-y-posgrados/master-en-artes-digitales-y-programacion-creativa"
   },
   {
     "title": {
@@ -399,44 +438,6 @@
   },
   {
     "title": {
-      "ES": "Vòrtex - microincubadora de videojuegos",
-      "EN": "Vòrtex - videogames incubator",
-      "CA": "Vòrtex - microincubadora de videojocs"
-    },
-    "category": {
-      "ES": "Programa Público",
-      "EN": "Public Program",
-      "CA": "Programa Públic"
-    },
-    "year": "2023",
-    "description": {
-      "ES": "Micro-incubadora de videojuegos sociales y alternativos.",
-      "EN": "Micro-incubator for social and alternative video games.",
-      "CA": "Micro-incubadora de videojocs socials i alternatius."
-    },
-    "link": "https://arsgames.net/vortex/"
-  },
-  {
-    "title": {
-      "ES": "CTRL ALT PLAY: Alternativas Lúdicas al Control",
-      "EN": "CTRL ALT PLAY: Ludic Aleternatives to Control",
-      "CA": "CTRL ALT PLAY: Alternatives Lúdiques al Control"
-    },
-    "category": {
-      "ES": "Exposición",
-      "EN": "Exhibition",
-      "CA": "Exposició"
-    },
-    "year": "2022",
-    "description": {
-      "ES": "Exposición sobre los videojuegos y el concepto de control",
-      "EN": "Exhibition on video games and the concept of control",
-      "CA": "Exposició sobre els videojocs i el concepte de control"
-    },
-    "link": "https://www.flickr.com/photos/195661353@N02/albums/72177720299100575/with/52086006788"
-  },
-  {
-    "title": {
       "ES": "Diversidad en el videojuego",
       "EN": "Diversity in Video Games",
       "CA": "Diversitat en el videojoc"
@@ -456,6 +457,120 @@
   },
   {
     "title": {
+      "ES": "Homo Ludens: videojuegos para entender el presente",
+      "EN": "Homo Ludens: videogames to understand the present",
+      "CA": "Homo Ludens: videjocs per entendre el present"
+    },
+    "category": {
+      "ES": "Exposición",
+      "EN": "Exhibition",
+      "CA": "Exposició"
+    },
+    "year": "2020–2024",
+    "description": {
+      "ES": "Exposición sobre el videojuego como objeto cultural y artístico.",
+      "EN": "Exhibition on video games as cultural and artistic objects.",
+      "CA": "Exposició sobre el videojoc com a objecte cultural i artístic."
+    },
+    "link": "https://caixaforum.org/es/barcelona/p/homo-ludens-barcelona"
+  },
+  {
+    "title": {
+      "ES": "Presente y Futuro del Videojuego Español",
+      "EN": "Present and Future of Spanish Video Games",
+      "CA": "Present i Futur del Videojoc Espanyol"
+    },
+    "category": {
+      "ES": "Exposición",
+      "EN": "Exhibition",
+      "CA": "Exposició"
+    },
+    "year": "2024",
+    "description": {
+      "ES": "Exposición y ciclo de actividades en el Instituto Cervantes de Tokio",
+      "EN": "Exhibition and series of activities at the Cervantes Institute in Tokyo",
+      "CA": "Exposició i cicle d'activitats a l'Institut Cervantes de Tòquio"
+    },
+    "link": "https://cultura.cervantes.es/tokio/es/presente-y-futuro-del-videojuego-espa%C3%B1ol/172261"
+  },
+  {
+    "title": {
+      "ES": "GameArtopia - Archivo virtual jugable de Game Art iberoamericano.",
+      "EN": "GameArtopia - Playable virtual archive of Ibero-American Game Art.",
+      "CA": "GameArtopia - Arxiu virtual jugable de Game Art iberoamericà."
+    },
+    "category": {
+      "ES": "Exposición",
+      "EN": "Exhibition",
+      "CA": "Exposició"
+    },
+    "year": "2023–2024",
+    "description": {
+      "ES": "",
+      "EN": "",
+      "CA": ""
+    },
+    "link": "https://gameartopia.lucacarrubba.cc"
+  },
+  {
+    "title": {
+      "ES": "Diálogos Industria Videojuego",
+      "EN": "Video Game Industry Dialogues",
+      "CA": "Diàlegs Indústria Videojoc"
+    },
+    "category": {
+      "ES": "Programa Público",
+      "EN": "Public Program",
+      "CA": "Programa Públic"
+    },
+    "year": "2024",
+    "description": {
+      "ES": "Ciclo de conversaciones España-Japón.",
+      "EN": "Spain-Japan conversation cycle.",
+      "CA": "Cicle de converses Espanya-Japó."
+    },
+    "link": "https://www.youtube.com/watch?v=pyZD4f6cJ2s"
+  },
+  {
+    "title": {
+      "ES": "Jurado Japan Prize",
+      "EN": "Japan Prize Jury",
+      "CA": "Jurat Japan Prize"
+    },
+    "category": {
+      "ES": "Jurado",
+      "EN": "Jury",
+      "CA": "Jurat"
+    },
+    "year": "2023",
+    "description": {
+      "ES": "Miembro del jurado del Japan Prize",
+      "EN": "Japan Prize jury member",
+      "CA": "Membre del jurat del Japan Prize"
+    },
+    "link": "https://www.nhk.or.jp/jp-prize/"
+  },
+  {
+    "title": {
+      "ES": "Vòrtex - microincubadora de videojuegos",
+      "EN": "Vòrtex - videogames incubator",
+      "CA": "Vòrtex - microincubadora de videojocs"
+    },
+    "category": {
+      "ES": "Programa Público",
+      "EN": "Public Program",
+      "CA": "Programa Públic"
+    },
+    "year": "2023",
+    "description": {
+      "ES": "Micro-incubadora de videojuegos sociales y alternativos.",
+      "EN": "Micro-incubator for social and alternative video games.",
+      "CA": "Micro-incubadora de videojocs socials i alternatius."
+    },
+    "link": "https://arsgames.net/vortex/"
+  },
+  {
+    "title": {
       "ES": "Estudio sobre estereotipos y género",
       "EN": "Study on Stereotypes and Gender",
       "CA": "Estudi sobre estereotips i gènere"
@@ -472,6 +587,63 @@
       "CA": "Diagnòstic i solucions per promoure canvis a la indústria."
     },
     "link": "https://cimamujerescineastas.es/wp-content/uploads/2023/03/2023_videojuegos_cima.pdf"
+  },
+  {
+    "title": {
+      "ES": "Videojuegos y discapacidad",
+      "EN": "Video Games & Disability",
+      "CA": "Videojocs i discapacitat"
+    },
+    "category": {
+      "ES": "Consultoría",
+      "EN": "Consultancy",
+      "CA": "Consultoria"
+    },
+    "year": "2023",
+    "description": {
+      "ES": "Casos de estudio sobre discapacidad y sus usos.",
+      "EN": "Case studies on disability and its uses.",
+      "CA": "Casos d'estudi sobre discapacitat i els seus usos."
+    },
+    "link": "https://www.amputats-santjordi.org/noticies/els-videojocs-i-la-discapacitat"
+  },
+  {
+    "title": {
+      "ES": "PARTICIPA TIC",
+      "EN": "PARTICIPA TIC",
+      "CA": "PARTICIPA TIC"
+    },
+    "category": {
+      "ES": "Consultoría",
+      "EN": "Consultancy",
+      "CA": "Consultoria"
+    },
+    "year": "2023",
+    "description": {
+      "ES": "Investigación sobre participación digital juvenil.",
+      "EN": "Research on youth digital participation.",
+      "CA": "Recerca sobre participació digital juvenil."
+    },
+    "link": "https://www.ferrerguardia.org/web/content/26484?access_token=34915222-5857-4259-afa8-6465cfaa5ea3&unique=f14ad4901fda52c72364bc7a109b90b017b0b642"
+  },
+  {
+    "title": {
+      "ES": "CTRL ALT PLAY: Alternativas Lúdicas al Control",
+      "EN": "CTRL ALT PLAY: Ludic Aleternatives to Control",
+      "CA": "CTRL ALT PLAY: Alternatives Lúdiques al Control"
+    },
+    "category": {
+      "ES": "Exposición",
+      "EN": "Exhibition",
+      "CA": "Exposició"
+    },
+    "year": "2022",
+    "description": {
+      "ES": "Exposición sobre los videojuegos y el concepto de control",
+      "EN": "Exhibition on video games and the concept of control",
+      "CA": "Exposició sobre els videojocs i el concepte de control"
+    },
+    "link": "https://www.flickr.com/photos/195661353@N02/albums/72177720299100575/with/52086006788"
   },
   {
     "title": {
@@ -510,62 +682,5 @@
       "CA": "Videojocs a Barcelona i Economia Social i Solidària."
     },
     "link": "https://arsgames.net/wp-content/uploads/2020/11/main1.pdf"
-  },
-  {
-    "title": {
-      "ES": "Videojuegos y discapacidad",
-      "EN": "Video Games & Disability",
-      "CA": "Videojocs i discapacitat"
-    },
-    "category": {
-      "ES": "Consultoría",
-      "EN": "Consultancy",
-      "CA": "Consultoria"
-    },
-    "year": "2023",
-    "description": {
-      "ES": "Casos de estudio sobre discapacidad y sus usos.",
-      "EN": "Case studies on disability and its uses.",
-      "CA": "Casos d'estudi sobre discapacitat i els seus usos."
-    },
-    "link": "https://www.amputats-santjordi.org/noticies/els-videojocs-i-la-discapacitat"
-  },
-    {
-    "title": {
-      "ES": "Mesa del Videojuego Catalán",
-      "EN": "Catalan Video Game Council",
-      "CA": "Taula del Videojoc Catalá"
-    },
-    "category": {
-      "ES": "Consultoría",
-      "EN": "Consultancy",
-      "CA": "Consultoria"
-    },
-    "year": "2024-2026",
-    "description": {
-      "ES": "Participación en la definición de actuaciones.",
-      "EN": "Participation in the definition of strategic actions.",
-      "CA": "Participació en la definició d'actuacions."
-    },
-    "link": "https://www.videojocscatalans.cat/taula-videojocs#passem-pantalla"
-  },
-  {
-    "title": {
-      "ES": "PARTICIPA TIC",
-      "EN": "PARTICIPA TIC",
-      "CA": "PARTICIPA TIC"
-    },
-    "category": {
-      "ES": "Consultoría",
-      "EN": "Consultancy",
-      "CA": "Consultoria"
-    },
-    "year": "2023",
-    "description": {
-      "ES": "Investigación sobre participación digital juvenil.",
-      "EN": "Research on youth digital participation.",
-      "CA": "Recerca sobre participació digital juvenil."
-    },
-    "link": "https://www.ferrerguardia.org/web/content/26484?access_token=34915222-5857-4259-afa8-6465cfaa5ea3&unique=f14ad4901fda52c72364bc7a109b90b017b0b642"
   }
 ]

@@ -14,8 +14,8 @@ type Role = {
 // Define roles with translations
 const roles: Role[] = [
   {
-    line1: { ES: "GESTOR", EN: "CULTURAL", CA: "GESTOR" },
-    line2: { ES: "CULTURAL", EN: "MANAGER", CA: "CULTURAL" }
+    line1: { ES: "INVESTIGADOR", EN: "CULTURAL", CA: "INVESTIGADOR" },
+    line2: { ES: "CULTURAL", EN: "RESEARCHER", CA: "CULTURAL" }
   },
   {
     line1: { ES: "COMISARIO", EN: "DIGITAL ART", CA: "COMISSARI" },
