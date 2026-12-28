@@ -53,9 +53,9 @@ const translations: Record<string, Record<Language, string>> = {
     CA: "PROJECTES"
   },
   "projects.selection": {
-    ES: "SELECCIÓN 2020-2026",
-    EN: "SELECTION 2020-2026",
-    CA: "SELECCIÓ 2020-2026"
+    ES: "SELECCIÓN 2020–2027",
+    EN: "SELECTION 2020–2027",
+    CA: "SELECCIÓ 2020–2027"
   },
   "projects.all": {
     ES: "TODOS",

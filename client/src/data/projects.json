@@ -1,5 +1,165 @@
 [
   {
+    "image": "/projects/antipodes.webp",
+    "title": {
+      "ES": "Materialitats i extractivismes",
+      "EN": "Materialitats i extractivismes",
+      "CA": "Materialitats i extractivismes"
+    },
+    "category": {
+      "ES": "Programa Público",
+      "EN": "Public Program",
+      "CA": "Programa Públic"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Participación en el Festival Les Antípodes 2026.",
+      "EN": "Participation in the 2026 Les Antípodes festival.",
+      "CA": "Participació en el Festival Les Antípodes 2026."
+    },
+    "link": "https://lesantipodes.com/"
+  },
+  {
+    "image": "/projects/eth-tech.webp",
+    "title": {
+      "ES": "ETH-TECH — Industry Educathon",
+      "EN": "ETH-TECH — Industry Educathon",
+      "CA": "ETH-TECH — Industry Educathon"
+    },
+    "category": {
+      "ES": "Consultoría",
+      "EN": "Consultancy",
+      "CA": "Consultoria"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Participación en Educathon en calidad de experto.",
+      "EN": "Expert participant in the Educathon.",
+      "CA": "Participació en l’Educathon com a expert."
+    },
+    "link": "https://eth-tech.eu/"
+  },
+  {
+    "image": "/projects/edutec.webp",
+    "title": {
+      "ES": "Patrones oscuros en el juego digital infantil y juvenil",
+      "EN": "Dark patterns in digital games for children and young people",
+      "CA": "Patrons foscos en el joc digital infantil i juvenil"
+    },
+    "category": {
+      "ES": "Academia",
+      "EN": "Academia",
+      "CA": "Acadèmia"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Comunicación sobre desafíos educativos del capitalismo de plataforma.",
+      "EN": "Talk on the educational challenges of platform capitalism.",
+      "CA": "Comunicació sobre els reptes educatius del capitalisme de plataforma."
+    },
+    "link": "https://www.fue.uji.es/jornadas/EX260027"
+  },
+  {
+    "image": "/projects/aspb.webp",
+    "title": {
+      "ES": "Inteligencia artificial y desinformación",
+      "EN": "Artificial intelligence and disinformation",
+      "CA": "Intel·ligència artificial i desinformació"
+    },
+    "category": {
+      "ES": "Programa Público",
+      "EN": "Public Program",
+      "CA": "Programa Públic"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Formación sobre fake news y IA.",
+      "EN": "Training on fake news and AI.",
+      "CA": "Formació sobre fake news i IA."
+    },
+    "link": "https://www.aspb.cat/"
+  },
+  {
+    "image": "/projects/drops.webp",
+    "title": {
+      "ES": "Drops",
+      "EN": "Drops",
+      "CA": "Drops"
+    },
+    "category": {
+      "ES": "Investigación Artística",
+      "EN": "Art Research",
+      "CA": "Recerca Artística"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Videojuego musical experimental.",
+      "EN": "Experimental music game.",
+      "CA": "Videojoc musical experimental."
+    },
+    "link": "https://drops.lucacarrubba.cc/"
+  },
+  {
+    "image": "/projects/memoria-colonial.webp",
+    "title": {
+      "ES": "Memoria colonial del franquismo",
+      "EN": "The colonial memory of Francoism",
+      "CA": "Memòria colonial del franquisme"
+    },
+    "category": {
+      "ES": "Investigación Artística",
+      "EN": "Art Research",
+      "CA": "Recerca Artística"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Monumento franquista en Barcelona.",
+      "EN": "A Francoist monument in Barcelona.",
+      "CA": "Monument franquista a Barcelona."
+    },
+    "link": "https://memoria-colonial.lucacarrubba.cc/"
+  },
+  {
+    "image": "/projects/transformant-des-dels-marges.webp",
+    "title": {
+      "ES": "Transformant des dels marges",
+      "EN": "Transformant des dels marges",
+      "CA": "Transformant des dels marges"
+    },
+    "category": {
+      "ES": "Consultoría",
+      "EN": "Consultancy",
+      "CA": "Consultoria"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Asesoramiento curatorial para exposición.",
+      "EN": "Curatorial advice for the exhibition.",
+      "CA": "Assessorament curatorial per a l’exposició."
+    },
+    "link": "https://ualumni.uvic.cat/node/1003"
+  },
+  {
+    "image": "/projects/volcan.webp",
+    "title": {
+      "ES": "Volcán 24-25",
+      "EN": "Volcán 24-25",
+      "CA": "Volcán 24-25"
+    },
+    "category": {
+      "ES": "Programa Público",
+      "EN": "Public Program",
+      "CA": "Programa Públic"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Artículo sobre arte y videojuego.",
+      "EN": "Article on art and video games.",
+      "CA": "Article sobre art i videojocs."
+    },
+    "link": "https://mim.cl/eventos/volcan-2026-un-encuentro-para-explorar-el-impacto-de-internet-en-nuestras-vidas"
+  },
+  {
     "image": "/projects/checkpoint.webp",
     "title": {
       "ES": "CHECKPOINT: jugar y pensar para construir el futuro",

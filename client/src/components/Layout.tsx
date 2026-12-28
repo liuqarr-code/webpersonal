@@ -72,7 +72,7 @@ export default function Layout({ children }: LayoutProps) {
             
           </h2>
           <div className="text-right font-body text-xs md:text-sm">
-            <p>Copyleft 2026 Luca Carrubba</p>
+            <p>Copyleft 2027 Luca Carrubba</p>
             <p>{t("footer.designed")}</p>
           </div>
         </div>
