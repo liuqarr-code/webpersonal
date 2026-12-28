@@ -162,3 +162,60 @@
     }
   }
 }
+
+.project-preview {
+  position: fixed;
+  z-index: 100;
+  pointer-events: none;
+  width: min(32vw, 460px, 60vh);
+  filter: drop-shadow(0 3px 9px rgb(0 0 0 / 16%));
+  height: auto;
+  max-height: 38vh;
+  object-fit: contain;
+  left: var(--x);
+  top: var(--y);
+  translate: -50% -50%;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-preview:not([hidden]) {
+    animation: preview-in 170ms ease-out;
+  }
+}
+
+@keyframes preview-in {
+  from { opacity: 0; transform: scale(0.75); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width: 767px), (hover: none) {
+  [data-preview] .project-meta {
+    --thumb-width: min(38vw, 180px);
+    position: relative;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: calc(var(--thumb-width) * 0.625);
+    padding-right: calc(var(--thumb-width) + 12px);
+    overflow-wrap: anywhere;
+  }
+
+  [data-preview] .project-meta svg {
+    display: none;
+  }
+
+  .project-preview-mobile {
+    position: absolute;
+    left: auto;
+    right: 0;
+    top: 50%;
+    translate: 0 -50%;
+    max-height: calc(var(--thumb-width) * 0.625);
+    object-position: right center;
+    transform-origin: bottom right;
+    width: auto;
+    max-width: var(--thumb-width);
+  }
+}

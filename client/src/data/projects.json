@@ -1,5 +1,6 @@
 [
   {
+    "image": "/projects/checkpoint.webp",
     "title": {
       "ES": "CHECKPOINT: jugar y pensar para construir el futuro",
       "EN": "CHECKPOINT: playing and thinking to build the future",
@@ -19,6 +20,7 @@
     "link": "https://www.lacasaencendida.es/intervencion/checkpoint-jugar-y-pensar-para-construir-el-futuro"
   },
   {
+    "image": "/projects/eit-culture.webp",
     "title": {
       "ES": "Pool de expertos de EIT Culture & Creativity",
       "EN": "EIT Culture & Creativity Pool of Experts",
@@ -38,6 +40,7 @@
     "link": "https://eit-culture-creativity.eu"
   },
   {
+    "image": "/projects/bluetile.webp",
     "title": {
       "ES": "Patrones oscuros — Bluetile",
       "EN": "Dark Patterns — Bluetile",
@@ -57,6 +60,7 @@
     "link": "https://www.bluetile.com"
   },
   {
+    "image": "/projects/uoc.webp",
     "title": {
       "ES": "Profesor lector — UOC",
       "EN": "Assistant Professor — UOC",
@@ -76,6 +80,7 @@
     "link": "https://recerca.uoc.edu/investigadores/2580846/detalle"
   },
   {
+    "image": "/projects/biennal-pensament.webp",
     "title": {
       "ES": "Videojuegos, datos y disputa cultural en la era de las plataformas",
       "EN": "Video games, data and cultural contestation in the platform era",
@@ -95,6 +100,7 @@
     "link": "https://www.biennaldepensament.barcelona/es/actividades/videojuegos-datos-y-disputa-cultural-en-la-era-de-las-plataformas"
   },
   {
+    "image": "/projects/dali.webp",
     "title": {
       "ES": "Dalí Fellowship Programme",
       "EN": "Dalí Fellowship Programme",
@@ -114,6 +120,7 @@
     "link": "https://www.salvador-dali.org/es/fundacion-dali/becas/dali-fellowship-programme/"
   },
   {
+    "image": "/projects/esbrina.webp",
     "title": {
       "ES": "Visitante ESBRINA",
       "EN": "ESBRINA Visitor",
@@ -133,6 +140,7 @@
     "link": "https://esbrina.eu/es/visitantes/"
   },
   {
+    "image": "/projects/infancias.webp",
     "title": {
       "ES": "Infancias, videojuegos y patrones oscuros de diseño",
       "EN": "Childhood, Video Games, and Dark Design Patterns",
@@ -152,6 +160,7 @@
     "link": "https://eldiariodelaeducacion.com/2026/03/16/videojuegos-online-menores-riesgos-educacion/"
   },
   {
+    "image": "/projects/respawn.webp",
     "title": {
       "ES": "RESPAWN",
       "EN": "RESPAWN",
@@ -171,6 +180,7 @@
     "link": "https://www.lacasaencendida.es/mediacion/respawn-videojuegos-para-entender-el-presente-y-disenar-futuros"
   },
   {
+    "image": "/projects/al-calor.webp",
     "title": {
       "ES": "Al calor devenimos hembras",
       "EN": "In the Heat We Become Female",
@@ -190,6 +200,7 @@
     "link": "https://www.hactebcn.org/es/actualitat/el-proyecto-al-calor-devenimos-hembras-seleccionado-para-la-beca-barcelona-crea-hacte/"
   },
   {
+    "image": "/projects/premis-bcn.webp",
     "title": {
       "ES": "Premio Ciudad de Barcelona",
       "EN": "Barcelona City Award",
@@ -209,6 +220,7 @@
     "link": "https://premsaicub.bcn.cat/2026/01/30/els-premis-ciutat-de-barcelona-2025-distingeixen-lexcellencia-en-els-ambits-de-la-cultura-la-ciencia-i-leducacio-amb-reconeixements-agrupats-en-19-categories/"
   },
   {
+    "image": "/projects/zona-hacker.webp",
     "title": {
       "ES": "Zona Hacker",
       "EN": "Hacker Zone",
@@ -228,6 +240,7 @@
     "link": "https://zonahacker.arsgames.net/"
   },
   {
+    "image": "/projects/nostalgia-futuro.webp",
     "title": {
       "ES": "Nostalgia de Futuro: atravesando el colapso ",
       "EN": "Nostalgia for the Future: Traversing the Collapse",
@@ -247,6 +260,7 @@
     "link": "https://www.lacapella.barcelona/es/programacion/exposiciones/nostalgia-de-futuro-atravesando-el-colapso"
   },
   {
+    "image": "/projects/master-bau.webp",
     "title": {
       "ES": "Docencia Máster",
       "EN": "Master's Teaching",
@@ -266,6 +280,7 @@
     "link": "https://www.baued.es/estudios/masters-y-posgrados/master-en-artes-digitales-y-programacion-creativa"
   },
   {
+    "image": "/projects/taula-videojoc.webp",
     "title": {
       "ES": "Mesa del Videojuego Catalán",
       "EN": "Catalan Video Game Council",
@@ -285,6 +300,7 @@
     "link": "https://www.videojocscatalans.cat/taula-videojocs#passem-pantalla"
   },
   {
+    "image": "/projects/indieverse.webp",
     "title": {
       "ES": "Del Indiepocalypse al Indieverse",
       "EN": "From Indiepocalypse to Indieverse",
@@ -304,6 +320,7 @@
     "link": "https://i3v.citm.upc.edu/?page_id=131&lang=es"
   },
   {
+    "image": "/projects/ciudad-en-juego.webp",
     "title": {
       "ES": "La Ciudad Visible / La Ciudad en Juego",
       "EN": "The Visible City / The City at Play",
@@ -323,6 +340,7 @@
     "link": "https://www.centrocentro.org/exposicion/la-ciudad-visible-la-ciudad-en-juego"
   },
   {
+    "image": "/projects/cartografiar.webp",
     "title": {
       "ES": "Cartografiar el poder: de la imprenta al algoritmo",
       "EN": "Mapping power: from the printing press to the algorithm",
@@ -342,6 +360,7 @@
     "link": "https://www.dissenyhub.barcelona/es/actividad/cartografiar-el-poder-de-la-imprenta-al-algoritmo"
   },
   {
+    "image": "/projects/narrar.webp",
     "title": {
       "ES": "Narrar [con] la imagen",
       "EN": "Narrating [with] the Image",
@@ -361,6 +380,7 @@
     "link": "https://fotocolectania.org/es/activity/464/narrar-con-la-imagen-videoludica"
   },
   {
+    "image": "/projects/descolonizar.webp",
     "title": {
       "ES": "Descolonizar la imagen",
       "EN": "Decolonizing the Image",
@@ -380,6 +400,7 @@
     "link": "https://fotocolectania.org/es/activity/465/taller-descolonizar-la-imagen-videoludica"
   },
   {
+    "image": "/projects/direccion-tesis.webp",
     "title": {
       "ES": "Dirección de Tesis",
       "EN": "Thesis Supervision",
@@ -399,6 +420,7 @@
     "link": "#"
   },
   {
+    "image": "/projects/audiogamesxr.webp",
     "title": {
       "ES": "AudiogamesXR",
       "EN": "AudiogamesXR",
@@ -418,6 +440,7 @@
     "link": "https://audiogamesxr.com/"
   },
   {
+    "image": "/projects/derecho-al-juego.webp",
     "title": {
       "ES": "Derecho al Juego",
       "EN": "Right to Play",
@@ -437,6 +460,7 @@
     "link": "https://derechoaljuego.digital/"
   },
   {
+    "image": "/projects/diversidad.webp",
     "title": {
       "ES": "Diversidad en el videojuego",
       "EN": "Diversity in Video Games",
@@ -456,6 +480,7 @@
     "link": "https://culturadigital.blog.gencat.cat/wp-content/uploads/2025/12/Informe_diversitat_-videojoc_conclusions_recomanacions.pdf"
   },
   {
+    "image": "/projects/homo-ludens.webp",
     "title": {
       "ES": "Homo Ludens: videojuegos para entender el presente",
       "EN": "Homo Ludens: videogames to understand the present",
@@ -475,6 +500,7 @@
     "link": "https://caixaforum.org/es/barcelona/p/homo-ludens-barcelona"
   },
   {
+    "image": "/projects/cervantes-tokio.webp",
     "title": {
       "ES": "Presente y Futuro del Videojuego Español",
       "EN": "Present and Future of Spanish Video Games",
@@ -494,6 +520,7 @@
     "link": "https://cultura.cervantes.es/tokio/es/presente-y-futuro-del-videojuego-espa%C3%B1ol/172261"
   },
   {
+    "image": "/projects/gameartopia.webp",
     "title": {
       "ES": "GameArtopia - Archivo virtual jugable de Game Art iberoamericano.",
       "EN": "GameArtopia - Playable virtual archive of Ibero-American Game Art.",
@@ -513,6 +540,7 @@
     "link": "https://gameartopia.lucacarrubba.cc"
   },
   {
+    "image": "/projects/dialogos.webp",
     "title": {
       "ES": "Diálogos Industria Videojuego",
       "EN": "Video Game Industry Dialogues",
@@ -532,6 +560,7 @@
     "link": "https://www.youtube.com/watch?v=pyZD4f6cJ2s"
   },
   {
+    "image": "/projects/japan-prize.webp",
     "title": {
       "ES": "Jurado Japan Prize",
       "EN": "Japan Prize Jury",
@@ -551,6 +580,7 @@
     "link": "https://www.nhk.or.jp/jp-prize/"
   },
   {
+    "image": "/projects/vortex.webp",
     "title": {
       "ES": "Vòrtex - microincubadora de videojuegos",
       "EN": "Vòrtex - videogames incubator",
@@ -570,6 +600,7 @@
     "link": "https://arsgames.net/vortex/"
   },
   {
+    "image": "/projects/estereotipos.webp",
     "title": {
       "ES": "Estudio sobre estereotipos y género",
       "EN": "Study on Stereotypes and Gender",
@@ -589,6 +620,7 @@
     "link": "https://cimamujerescineastas.es/wp-content/uploads/2023/03/2023_videojuegos_cima.pdf"
   },
   {
+    "image": "/projects/discapacidad.webp",
     "title": {
       "ES": "Videojuegos y discapacidad",
       "EN": "Video Games & Disability",
@@ -608,6 +640,7 @@
     "link": "https://www.amputats-santjordi.org/noticies/els-videojocs-i-la-discapacitat"
   },
   {
+    "image": "/projects/participatic.webp",
     "title": {
       "ES": "PARTICIPA TIC",
       "EN": "PARTICIPA TIC",
@@ -627,6 +660,7 @@
     "link": "https://www.ferrerguardia.org/web/content/26484?access_token=34915222-5857-4259-afa8-6465cfaa5ea3&unique=f14ad4901fda52c72364bc7a109b90b017b0b642"
   },
   {
+    "image": "/projects/ctrl-alt-play.webp",
     "title": {
       "ES": "CTRL ALT PLAY: Alternativas Lúdicas al Control",
       "EN": "CTRL ALT PLAY: Ludic Aleternatives to Control",
@@ -646,6 +680,7 @@
     "link": "https://www.flickr.com/photos/195661353@N02/albums/72177720299100575/with/52086006788"
   },
   {
+    "image": "/projects/dialogo-interreligioso.svg",
     "title": {
       "ES": "Diálogo interreligioso",
       "EN": "Interreligious Dialogue",
@@ -665,6 +700,7 @@
     "link": "https://arsgames.net/wp-content/uploads/2021/10/Informe-religi%C3%B3n-e-interculturalidad_compressed.pdf"
   },
   {
+    "image": "/projects/industria-bcn.webp",
     "title": {
       "ES": "Industria creativa BCN",
       "EN": "Creative Industry BCN",

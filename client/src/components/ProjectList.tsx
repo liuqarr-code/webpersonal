@@ -1,7 +1,9 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef, type PointerEvent } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import projectsData from "@/data/projects.json";
+
+const scrollMode = "(max-width: 767px), (hover: none)";
 
 interface Project {
   title: {
@@ -21,6 +23,7 @@ interface Project {
     CA: string;
   };
   link: string;
+  image?: string;
 }
 
 interface ProjectListProps {
@@ -34,6 +37,75 @@ export default function ProjectList({ selectedCategory }: ProjectListProps) {
   const [hasMore, setHasMore] = useState(true);
   const [filteredProjects, setFilteredProjects] = useState<Project[]>([]);
 
+  const list = useRef<HTMLDivElement>(null);
+  const [centerImage, setCenterImage] = useState<string | null>(null);
+
+  useEffect(() => {
+    const mode = window.matchMedia(scrollMode);
+    let observer: IntersectionObserver | undefined;
+
+    function observeCenter() {
+      observer?.disconnect();
+      if (!mode.matches || !list.current) {
+        setCenterImage(null);
+        return;
+      }
+
+      hidePreview();
+      // A thin horizontal band through the middle of the viewport.
+      const inset = Math.max(0, Math.floor(window.innerHeight / 2) - 1);
+      const rows = list.current.querySelectorAll<HTMLElement>("[data-preview]");
+      if (!rows.length) setCenterImage(null);
+      observer = new IntersectionObserver(entries => {
+        const active = entries.find(entry => entry.isIntersecting);
+        if (active) {
+          setCenterImage((active.target as HTMLElement).dataset.preview ?? null);
+          return;
+        }
+        for (const entry of entries) {
+          const src = (entry.target as HTMLElement).dataset.preview!;
+          setCenterImage(current => current === src ? null : current);
+        }
+      }, { rootMargin: `-${inset}px 0px` });
+      rows.forEach(row => observer?.observe(row));
+    }
+
+    setCenterImage(null);
+    observeCenter();
+    mode.addEventListener("change", observeCenter);
+    window.addEventListener("resize", observeCenter);
+    return () => {
+      observer?.disconnect();
+      mode.removeEventListener("change", observeCenter);
+      window.removeEventListener("resize", observeCenter);
+    };
+  }, [visibleProjects]);
+
+  const preview = useRef<HTMLImageElement>(null);
+
+  function hidePreview() {
+    const img = preview.current;
+    if (!img) return;
+    img.hidden = true;
+    img.removeAttribute("src");
+  }
+
+  function followPointer(event: PointerEvent<HTMLAnchorElement>, src: string) {
+    const img = preview.current;
+    if (!img || event.pointerType !== "mouse" || window.matchMedia(scrollMode).matches) return;
+    img.style.setProperty("--x", event.clientX + "px");
+    img.style.setProperty("--y", event.clientY + "px");
+    if (img.getAttribute("src") !== src) {
+      img.hidden = true;
+      img.src = src;
+    }
+  }
+
+  useEffect(() => {
+    window.addEventListener("blur", hidePreview);
+    return () => window.removeEventListener("blur", hidePreview);
+  }, []);
+
   const ITEMS_PER_PAGE = 4;
 
   const getLocalizedText = (obj: { ES: string; EN: string; CA: string }) => {
@@ -42,6 +114,7 @@ export default function ProjectList({ selectedCategory }: ProjectListProps) {
 
   // Filter projects when category changes
   useEffect(() => {
+    hidePreview();
     const allProjects = projectsData as unknown as Project[];
     let filtered = allProjects;
 
@@ -77,7 +150,18 @@ export default function ProjectList({ selectedCategory }: ProjectListProps) {
   };
 
   return (
-    <div className="flex flex-col">
+    <div ref={list} className="flex flex-col">
+      <img
+        ref={preview}
+        className="project-preview"
+        alt=""
+        hidden
+        decoding="async"
+        onLoad={({ currentTarget }) => {
+          if (currentTarget.naturalWidth) currentTarget.hidden = false;
+        }}
+        onError={hidePreview}
+      />
       {visibleProjects.length === 0 ? (
         <div className="py-12 text-center font-body opacity-50">
           {language === 'ES' ? 'No hay proyectos en esta categoría.' : 
@@ -87,8 +171,13 @@ export default function ProjectList({ selectedCategory }: ProjectListProps) {
       ) : (
         visibleProjects.map((project, index) => (
           <a 
-            key={index} 
+            key={index}
             href={project.link}
+            data-preview={project.image}
+            onPointerEnter={event => project.image && followPointer(event, project.image)}
+            onPointerMove={event => project.image && followPointer(event, project.image)}
+            onPointerLeave={hidePreview}
+            onPointerCancel={hidePreview}
             target="_blank"
             rel="noopener noreferrer"
             className="group relative border-b border-foreground py-8 md:py-12 transition-all duration-300 hover:bg-foreground hover:text-background px-2 md:px-4 block cursor-pointer"
@@ -104,7 +193,16 @@ export default function ProjectList({ selectedCategory }: ProjectListProps) {
                 </h3>
               </div>
               
-              <div className="flex items-center justify-between md:justify-end gap-8 md:w-1/2">
+              <div className="project-meta flex items-center justify-between md:justify-end gap-8 md:w-1/2">
+                {project.image && centerImage === project.image && (
+                  <img
+                    className="project-preview project-preview-mobile"
+                    src={project.image}
+                    alt=""
+                    decoding="async"
+                    onError={() => setCenterImage(null)}
+                  />
+                )}
                 <span className="font-body text-xs md:text-sm uppercase tracking-widest">
                   {getLocalizedText(project.category)}
                 </span>
