@@ -169,7 +169,7 @@ export default function Home() {
           </h2>
           <div className="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-foreground transition-all duration-500">
              <img 
-               src="/profile.png" 
+               src="/luca-carrubba-biennal.jpg"
                alt="Luca Carrubba" 
                className="w-full h-full object-cover"
              />
