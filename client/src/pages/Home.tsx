@@ -116,7 +116,7 @@ export default function Home() {
         </div>
         
         <div className="mt-8 md:mt-12 max-w-3xl ml-auto relative z-10">
-          <p className="font-body text-lg md:text-xl leading-relaxed border-l-4 border-foreground pl-6">
+          <p className="whitespace-pre-line font-body text-lg md:text-xl leading-relaxed border-l-4 border-foreground pl-6">
             {t("hero.intro")}
           </p>
         </div>
