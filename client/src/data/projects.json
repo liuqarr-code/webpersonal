@@ -160,6 +160,26 @@
     "link": "https://mim.cl/eventos/volcan-2026-un-encuentro-para-explorar-el-impacto-de-internet-en-nuestras-vidas"
   },
   {
+    "image": "/projects/jugar-en-temps-de-guerra.webp",
+    "title": {
+      "ES": "Jugar en tiempos de guerra",
+      "EN": "Playing in Times of War",
+      "CA": "Jugar en temps de guerra"
+    },
+    "category": {
+      "ES": "Programa Público",
+      "EN": "Public Program",
+      "CA": "Programa Públic"
+    },
+    "year": "2026",
+    "description": {
+      "ES": "Artículo para BUMP! Cultura Digital",
+      "EN": "Article for BUMP! Cultura Digital",
+      "CA": "Article per a BUMP! Cultura Digital"
+    },
+    "link": "https://culturadigital.blog.gencat.cat/jugar-temps-guerra/"
+  },
+  {
     "image": "/projects/checkpoint.webp",
     "title": {
       "ES": "CHECKPOINT: jugar y pensar para construir el futuro",
